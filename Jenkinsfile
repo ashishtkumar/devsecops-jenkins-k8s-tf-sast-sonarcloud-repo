@@ -7,7 +7,7 @@ pipeline {
     stage('CompileandRunSonarAnalysis') {
             steps {	
                 withCredentials([string(credentialsId: 'sonarcloud-token', variable: 'SONAR_TOKEN')]) {
-                    sh 'mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=testoneado -Dsonar.organization=testoneado -Dsonar.host.url=https://sonarcloud.io'
+                    sh 'mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=sreprod -Dsonar.organization=sreprod -Dsonar.host.url=https://sonarcloud.io'
                 }
 		}
       } 
